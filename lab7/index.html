@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HB COFFE</title>
+    <!-- Nhúng Font Awesome để lấy icon vị trí (pin) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Nhúng Google Font Montserrat cho giống font chữ gốc -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dautrang.css">
+    <link rel="stylesheet" href="phanchinh.css">
+    <link rel="stylesheet" href="chantrang.css">
+
+    <style>
+        .slideshow-embed-box {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 16px;
+        }
+        .slideshow-embed-box iframe {
+            width: 100%;
+            height: 480px;
+            border: 0;
+            border-radius: 10px;
+            display: block;
+        }
+        .tienich-section {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 25px;
+            background: #fdfbf7;
+            border-radius: 10px;
+            border: 1px solid #e6dfd5;
+        }
+        .tienich-title {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #4a2c18;
+        }
+        .like-share-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+            padding: 15px;
+            background: #fff;
+            border-radius: 8px;
+        }
+        .video-post-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+        .tienich-box {
+            flex: 1 1 48%;
+            min-width: 300px;
+            background: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+        .comment-wrapper {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .map-section {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 16px;
+        }
+        .map-section h2 {
+            text-align: center;
+            margin-bottom: 8px;
+            color: #4a2c18;
+        }
+        .map-section p {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #555;
+        }
+        .map-box {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e6dfd5;
+        }
+        .map-box iframe {
+            display: block;
+            width: 100%;
+            height: 420px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SDK của Facebook -->
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/vi_VN/sdk.js#xfbml=1&version=v21.0"></script>
+
+    <header class="main-header">
+        <div class="header-container">
+            
+            <!-- PHẦN 1: HEADER LEFT (Menu bên trái) -->
+            <nav class="header-left">
+                <ul class="nav-list">
+                    <li><a href="thucdon.html" class="active">THỰC ĐƠN</a></li>
+                    <li><a href="#">KHÁM PHÁ</a></li>
+                    <li><a href="#">NGHỀ NGHIỆP</a></li>
+                    <li><a href="#">HỖ TRỢ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-logo">
+                <a href="#">
+                    <img src="img1.jpg" alt="HB Coffee Logo">
+                </a>
+            </div>
+
+            <!-- PHẦN 3: HEADER RIGHT (Tiện ích & Ngôn ngữ bên phải) -->
+            <div class="header-right">
+                <a href="#" class="order-link">ĐẶT HÀNG</a>
+                <a href="#" class="store-locator">
+                    <span>GIỚI THIỆU CỬA HÀNG</span>
+                </a>
+            </div>
+
+            <div class="header-actions">
+                <a href="#" class="action-icon" title="Tìm kiếm món">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="#" class="action-icon cart-btn" title="Giỏ hàng">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge"></span>
+                </a>
+                <a href="dangnhap.html" class="action-icon" title="Tài khoản">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- phần giữa -->
+    <main class="main-content">
+
+    <!-- TÍCH HỢP SLIDESHOW TỪ GOOGLE SLIDES -->
+    <section class="slideshow-embed-box">
+        <iframe 
+            src="https://docs.google.com/presentation/d/e/2PACX-1vQ7pWeqosRyZMux4zGKr9qixV3u5yh01pfsrKfqCC4fg9IL-R23okzGPqykfXZLtRdk6jH5MrHRXX7-/pubembed?start=true&loop=true&delayms=3000" 
+            frameborder="0" 
+            allowfullscreen="true" 
+            mozallowfullscreen="true" 
+            webkitallowfullscreen="true">
+        </iframe>
+    </section>
+    
+    <!-- PHẦN 1: BANNER CÀ PHÊ -->
+    <section class="banner-coffee">
+        <div class="banner-container">
+            <div class="banner-text">
+                <h2>CÀ PHÊ</h2>
+                <p>
+                    Cà phê không chỉ là thức uống đánh thức vị giác mỗi buổi sáng, mà còn là chất xúc tác khơi nguồn cảm hứng và lưu giữ những khoảnh khắc kết nối đầy ấm áp.
+                </p>
+                <a href="#" class="btn-explore">KHÁM PHÁ THÊM</a>
+            </div>
+            <div class="banner-image">
+                <img src="img_main1.jpg" alt="Cà phê HB Coffee">
+            </div>
+        </div>
+    </section>
+
+    <!-- PHẦN 2: BANNER SINH TỐ -->
+    <section class="banner-sinhto">
+        <div class="banner-container">
+            <div class="banner-text">
+                <h2>SINH TỐ</h2>
+                <p>
+                   Sinh tố là sự hòa quyện mát lành từ những loại trái cây tươi ngon nhất, mang đến nguồn năng lượng xanh thuần khiết và đánh thức sự sảng khoái trong từng ngụm thưởng thức.
+                </p>
+                <a href="#" class="btn-explore">KHÁM PHÁ THÊM</a>
+            </div>
+            <div class="banner-image">
+                <img src="img-main2.jpg" alt="Sinh tố HB Coffee">
+            </div>
+        </div>
+    </section>
+
+    <!-- PHẦN 3: BANNER TRÀ ĐÀO -->
+    <section class="banner-tradao">
+        <div class="banner-container">
+            <div class="banner-text">
+                <h2>TRÀ ĐÀO</h2>
+                <p>
+                    "Trà đào là sự hòa quyện tinh tế giữa vị chát dịu thanh mát của lá trà và hương thơm ngọt ngào, mọng nước của đào chín, mang lại cảm giác sảng khoái tức thì."
+                </p>
+                <a href="#" class="btn-explore">KHÁM PHÁ THÊM</a>
+            </div>
+            <div class="banner-image">
+                <img src="img_main3.jpg" alt="Trà đào HB Coffee">
+            </div>
+        </div>
+    </section>
+
+    <!-- PHẦN 4: KHỐI BEST SELLER (3 COMBO) -->
+    <section class="best-seller-section">
+        <div class="best-seller-container">
+            
+            <!-- Tiêu đề khối -->
+            <div class="section-header">
+                <h2>BEST SELLER</h2>
+                <p>Những bộ đôi hương vị được yêu thích nhất tại HB Coffee</p>
+            </div>
+
+            <!-- Lưới 3 Combo -->
+            <div class="combo-grid">
+                
+                <!-- Combo 1 -->
+                <div class="combo-card">
+                    <div class="combo-image">
+                        <span class="combo-badge">Bán chạy #1</span>
+                        <img src="img_combo1.jpg" alt="Combo Tỉnh Táo Sáng Tạo">
+                    </div>
+                    <div class="combo-info">
+                        <h3>COMBO TỈNH TÁO</h3>
+                        <p class="combo-desc">1 Cà phê sữa đá truyền thống + Bánh sừng bò</p>
+                        <div class="combo-bottom">
+                            <div class="combo-price">
+                                <span class="current-price">55.000đ</span>
+                                <span class="old-price">65.000đ</span>
+                            </div>
+                            <a href="#" class="btn-order-combo">ĐẶT NGAY</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Combo 2 -->
+                <div class="combo-card">
+                    <div class="combo-image">
+                        <span class="combo-badge">Yêu thích</span>
+                        <img src="img_combo2.jpg" alt="Combo Nhiệt Đới Thanh Mát">
+                    </div>
+                    <div class="combo-info">
+                        <h3>COMBO NHIỆT ĐỚI</h3>
+                        <p class="combo-desc">1 Trà Vải + 1 Tiramisu</p>
+                        <div class="combo-bottom">
+                            <div class="combo-price">
+                                <span class="current-price">79.000đ</span>
+                                <span class="old-price">92.000đ</span>
+                            </div>
+                            <a href="#" class="btn-order-combo">ĐẶT NGAY</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Combo 3 -->
+                <div class="combo-card">
+                    <div class="combo-image">
+                        <span class="combo-badge">HỘI BẠN THÂM</span>
+                        <img src="img_combo3.jpg" alt="Combo Chiều Thư Giãn">
+                    </div>
+                    <div class="combo-info">
+                        <h3>COMBO CHIỀU THƯ GIÃN</h3>
+                        <p class="combo-desc">2 nước + 1 dĩa đồ ăn vặt</p>
+                        <div class="combo-bottom">
+                            <div class="combo-price">
+                                <span class="current-price">129.000đ</span>
+                                <span class="old-price">150.000đ</span>
+                            </div>
+                            <a href="#" class="btn-order-combo">ĐẶT NGAY</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TÍCH HỢP CÁC TIỆN ÍCH (LIKE & SHARE, VIDEO, POST, COMMENT) -->
+    <section class="tienich-section">
+        <h2 class="tienich-title">TIỆN ÍCH MẠNG XÃ HỘI</h2>
+
+        <!-- Nút Like và Share -->
+        <div class="like-share-wrapper">
+            <div class="fb-like" 
+                 data-href="https://www.facebook.com/facebook" 
+                 data-width="" 
+                 data-layout="button_count" 
+                 data-action="like" 
+                 data-size="large" 
+                 data-share="true">
+            </div>
+        </div>
+
+        <!-- Video và Post -->
+        <div class="video-post-grid">
+            <div class="tienich-box">
+                <h3>Video</h3>
+                <div class="fb-video" 
+                     data-href="https://www.facebook.com/facebook/videos/10153231379946729/" 
+                     data-width="500" 
+                     data-show-text="false">
+                </div>
+            </div>
+
+            <div class="tienich-box">
+                <h3>Post</h3>
+                <div class="fb-post" 
+                     data-href="https://www.facebook.com/20531316728/posts/10154009990506729/" 
+                     data-width="500" 
+                     data-show-text="true">
+                </div>
+            </div>
+        </div>
+
+        <!-- Comment -->
+        <div class="comment-wrapper">
+            <h3>Comment</h3>
+            <div class="fb-comments" 
+                 data-href="https://www.facebook.com/facebook" 
+                 data-width="100%" 
+                 data-numposts="5">
+            </div>
+        </div>
+    </section>
+
+    <!-- TÍCH HỢP GOOGLE MAP -->
+    <section class="map-section">
+        <h2>BẢN ĐỒ HB COFFEE</h2>
+        <p>354 Lê Thị Ngay, Tân Vĩnh Lộc, Bình Chánh, TP.HCM</p>
+        <div class="map-box">
+            <iframe
+                src="https://www.google.com/maps?q=354+L%C3%AA+Th%E1%BB%8B+Ngay,+T%C3%A2n+V%C4%A9nh+L%E1%BB%99c,+B%C3%ACnh+Ch%C3%A1nh,+TP.HCM&output=embed"
+                width="100%"
+                height="420"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- =========================================
+         CHÂN TRANG (FOOTER)
+         ========================================= -->
+    <footer class="main-footer">
+        <div class="boxfoot">
+            <!-- Cột 1: Địa chỉ quán -->
+            <div class="foot-col"> 
+                <h4>Địa chỉ quán</h4>
+                <p><strong>HB Coffee</strong></p>
+                <p>354 Lê Thị Ngay, Tân Vĩnh Lộc, Bình Chánh, TP.HCM</p>
+            </div>
+
+            <!-- Cột 2: Liên hệ & Giờ hoạt động -->
+            <div class="foot-col"> 
+                <h4>Liên hệ &amp; Giờ hoạt động</h4>
+                <p>Hotline: 1900 1900 (0903649536)</p>
+                <p>Email: cskh@hbcoffee.vn</p>
+                <p>Thứ 2 - CN: 7h00 - 22h30</p>
+            </div>
+
+            <!-- Cột 3: Kết nối & Hỗ trợ -->
+            <div class="foot-col"> 
+                <h4>Hỗ trợ khách hàng</h4>
+                <p><a href="#">Chính sách giao hàng &amp; đổi trả</a></p>
+                <p><a href="#">Điều khoản dịch vụ &amp; bảo mật</a></p>
+                <div class="foot-socials">
+                    <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Thẻ END: Dòng bản quyền dưới cùng -->
+        <div class="end-footer">
+            <p>&copy; 2026 HB Coffee. Bản quyền thuộc về HB Coffee Vietnam.</p>
+        </div>
+    </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Khung Header chính tiệp màu với nền kem sáng của logo */
+.main-header {
+    background: linear-gradient(180deg, #f2ede3 0%, #e7dfd2 100%);
+    width: 100%;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #dcd1be;
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* --- 1. HEADER LEFT --- */
+.header-left {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 45px;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #3d2817; /* Chữ màu nâu cà phê đậm nổi bật trên nền kem sáng */
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+/* Màu nhấn khi active hoặc hover */
+.nav-list a.active,
+.nav-list a:hover {
+    color: #b85d19; /* Màu cam đồng / nâu đất ấm */
+}
+
+/* --- 2. HEADER LOGO --- */
+.header-logo {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: 90px;
+}
+
+.header-logo img {
+    height: 90px;
+    width: auto;
+    display: block;
+    mix-blend-mode: normal; 
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* --- 3. HEADER RIGHT --- */
+.header-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 45px;
+    gap: 32px;
+}
+
+.header-right a {
+    text-decoration: none;
+    color: #3d2817; /* Đồng bộ màu chữ nâu đậm với bên trái */
+    transition: color 0.3s ease;
+}
+
+.header-right a:hover {
+    color: #b85d19;
+}
+
+.order-link {
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.store-locator {
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-left: 18px;
+    border-left: 1px solid #d4c8b4; /* Đường kẻ dọc mảnh ngăn cách chữ và icon */
+}
+
+.action-icon {
+    position: relative;
+    font-size: 16px;
+    color: #3d2817;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, color 0.3s ease;
+}
+
+.action-icon:hover {
+    color: #b85d19;
+    transform: translateY(-2px); /* Hiệu ứng nảy nhẹ khi di chuột */
+}
+
+/* Vòng tròn nhỏ báo số lượng trên icon Giỏ hàng */
+.cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    background-color: #b85d19;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
